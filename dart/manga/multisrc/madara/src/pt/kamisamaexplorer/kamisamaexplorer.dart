@@ -9,7 +9,7 @@ Source _kamisamaexplorerSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/pt/kamisamaexplorer/icon.png",
+      "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/pt/kamisamaexplorer/icon.png",
   dateFormat: "dd 'de' MMMM 'de' yyyy",
   dateFormatLocale: "pt-br",
 );

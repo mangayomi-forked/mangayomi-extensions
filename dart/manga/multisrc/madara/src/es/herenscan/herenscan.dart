@@ -8,7 +8,7 @@ Source _herenscanSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/herenscan/icon.png",
+      "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/dart/manga/multisrc/madara/src/es/herenscan/icon.png",
   dateFormat: "d 'de' MMM 'de' yyy",
   dateFormatLocale: "es",
 );

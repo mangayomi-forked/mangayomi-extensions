@@ -9,7 +9,7 @@ Source _emperorscanSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/es/emperorscan/icon.png",
+      "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/es/emperorscan/icon.png",
   dateFormat: "MMMM dd, yyyy",
   dateFormatLocale: "es",
 );

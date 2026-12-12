@@ -8,7 +8,7 @@ Source _leitordemangaSource = Source(
   isNsfw: false,
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/main/dart/manga/multisrc/madara/src/pt/leitordemanga/icon.png",
+      "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/dart/manga/multisrc/madara/src/pt/leitordemanga/icon.png",
   dateFormat: "dd/MM/yyyy",
   dateFormatLocale: "pt-br",
 );

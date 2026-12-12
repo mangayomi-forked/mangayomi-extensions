@@ -5,21 +5,13 @@ import 'src/en/komiklab/komiklab.dart';
 import 'src/en/azurescans/azurescans.dart';
 import 'src/en/cosmicscans/cosmicscans.dart';
 import 'src/id/cosmicscansid/cosmicscansid.dart';
-import 'src/id/duniakomikid/duniakomikid.dart';
-import 'src/tr/geceninlordu/geceninlordu.dart';
 import 'src/en/infernalvoidscans/infernalvoidscans.dart';
-import 'src/id/katakomik/katakomik.dart';
 import 'src/id/komikstation/komikstation.dart';
 import 'src/id/komikmama/komikmama.dart';
-import 'src/id/komikucom/komikucom.dart';
 import 'src/id/mangaindome/mangaindome.dart';
 import 'src/tr/mangacim/mangacim.dart';
 import 'src/id/mangatale/mangatale.dart';
 import 'src/tr/mangawt/mangawt.dart';
-import 'src/id/melokomik/melokomik.dart';
-import 'src/pt/origamiorpheans/origamiorpheans.dart';
-import 'src/fr/phenixscans/phenixscans.dart';
-import 'src/id/piscans/piscans.dart';
 import 'src/es/raikiscan/raikiscan.dart';
 import 'src/en/ravenscans/ravenscans.dart';
 import 'src/es/shadowmangas/shadowmangas.dart';
@@ -27,12 +19,10 @@ import 'src/en/suryascans/suryascans.dart';
 import 'src/fr/sushiscans/sushiscans.dart';
 import 'src/fr/sushiscan/sushiscan.dart';
 import 'src/tr/tarotscans/tarotscans.dart';
-import 'src/id/tukangkomik/tukangkomik.dart';
 import 'src/tr/turktoon/turktoon.dart';
 import 'src/tr/uzaymanga/uzaymanga.dart';
 import 'src/en/xcalibrscans/xcalibrscans.dart';
 import 'src/all/miauscan/miauscan.dart';
-import 'src/all/thunderscans/thunderscans.dart';
 import 'src/ar/areamanga/areamanga.dart';
 import 'src/ar/areascans/areascans.dart';
 import 'src/ar/aresnov/aresnov.dart';
@@ -50,7 +40,6 @@ import 'src/es/senpaiediciones/senpaiediciones.dart';
 import 'src/es/skymangas/skymangas.dart';
 import 'src/fr/flamescansfr/flamescansfr.dart';
 import 'src/fr/mangasscans/mangasscans.dart';
-import 'src/fr/rimuscans/rimuscans.dart';
 import 'src/fr/vfscan/vfscan.dart';
 import 'src/id/comicaso/comicaso.dart';
 import 'src/id/kiryuu/kiryuu.dart';
@@ -59,16 +48,12 @@ import 'src/id/komikindoco/komikindoco.dart';
 import 'src/id/mangakyo/mangakyo.dart';
 import 'src/id/mangayu/mangayu.dart';
 import 'src/id/mangkomik/mangkomik.dart';
-import 'src/id/masterkomik/masterkomik.dart';
 import 'src/id/natsu/natsu.dart';
 import 'src/id/sheamanga/sheamanga.dart';
 import 'src/id/shirakami/shirakami.dart';
 import 'src/it/walpurgisscan/walpurgisscan.dart';
 import 'src/pt/diskusscan/diskusscan.dart';
 import 'src/pt/irisscanlator/irisscanlator.dart';
-import 'src/pt/mangaschan/mangaschan.dart';
-import 'src/pt/mangasonline/mangasonline.dart';
-import 'src/pt/sssscanlator/sssscanlator.dart';
 import 'src/pt/tsundokutraducoes/tsundokutraducoes.dart';
 import 'src/th/mangamoon/mangamoon.dart';
 import 'src/tr/adumanga/adumanga.dart';
@@ -76,20 +61,17 @@ import 'src/tr/afroditscans/afroditscans.dart';
 import 'src/tr/athenamanga/athenamanga.dart';
 import 'src/tr/gaiatoon/gaiatoon.dart';
 import 'src/tr/majorscans/majorscans.dart';
-import 'src/tr/mangaefendisi/mangaefendisi.dart';
-import 'src/tr/mangakings/mangakings.dart';
 import 'src/tr/merlinshoujo/merlinshoujo.dart';
 import 'src/tr/nirvanamanga/nirvanamanga.dart';
 import 'src/tr/patimanga/patimanga.dart';
 import 'src/tr/raindropfansub/raindropfansub.dart';
 import 'src/tr/sereinscan/sereinscan.dart';
 import 'src/tr/shijiescans/shijiescans.dart';
-import 'src/tr/summertoon/summertoon.dart';
 import 'src/tr/zenithscans/zenithscans.dart';
 
 const mangareaderVersion = "0.1.67";
 const mangareaderSourceCodeUrl =
-    "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/mangareader.dart";
+    "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/mangareader.dart";
 
 List<Source> get mangareaderSourcesList => _mangareaderSourcesList;
 List<Source> _mangareaderSourcesList =
@@ -104,20 +86,12 @@ List<Source> _mangareaderSourcesList =
           cosmicscansSource,
           //CosmicScans.id (ID)
           cosmicscansidSource,
-          //DuniaKomik.id (ID)
-          duniakomikidSource,
-          //Gecenin Lordu (TR)
-          geceninlorduSource,
           //Infernal Void Scans (EN)
           infernalvoidscansSource,
-          //KataKomik (ID)
-          katakomikSource,
           //Komik Station (ID)
           komikstationSource,
           //KomikMama (ID)
           komikmamaSource,
-          //Komiku.com (ID)
-          komikucomSource,
           //Manga Indo.me (ID)
           mangaindomeSource,
           //Mangacim (TR)
@@ -126,14 +100,6 @@ List<Source> _mangareaderSourcesList =
           mangataleSource,
           //MangaWT (TR)
           mangawtSource,
-          //MELOKOMIK (ID)
-          melokomikSource,
-          //Origami Orpheans (PT-BR)
-          origamiorpheansSource,
-          //PhenixScans (FR)
-          phenixscansSource,
-          //Pi Scans (ID)
-          piscansSource,
           //Raiki Scan (ES)
           raikiscanSource,
           //Raven Scans (EN)
@@ -148,8 +114,6 @@ List<Source> _mangareaderSourcesList =
           sushiscanSource,
           //Tarot Scans (TR)
           tarotscansSource,
-          //TukangKomik (ID)
-          tukangkomikSource,
           //TurkToon (TR)
           turktoonSource,
           //Uzay Manga (TR)
@@ -158,8 +122,6 @@ List<Source> _mangareaderSourcesList =
           xcalibrscansSource,
           //Miau Scan (ALL)
           miauscanSource,
-          //Thunder Scans (ALL)
-          thunderscansSource,
           //أريا مانجا (AR)
           areamangaSource,
           //Area Scans (AR)
@@ -196,8 +158,6 @@ List<Source> _mangareaderSourcesList =
           flamescansfrSource,
           //Mangas Scans (FR)
           mangasscansSource,
-          //Rimu Scans (FR)
-          rimuscansSource,
           //VF Scan (FR)
           vfscanSource,
           //Comicaso (ID)
@@ -214,8 +174,6 @@ List<Source> _mangareaderSourcesList =
           mangayuSource,
           //Siren Komik (ID)
           mangkomikSource,
-          //Tenshi.id (ID)
-          masterkomikSource,
           //Natsu (ID)
           natsuSource,
           //Shea Manga (ID)
@@ -228,12 +186,6 @@ List<Source> _mangareaderSourcesList =
           diskusscanSource,
           //Iris Scanlator (PT-BR)
           irisscanlatorSource,
-          //Mangás Chan (PT-BR)
-          mangaschanSource,
-          //Mangás Online (PT-BR)
-          mangasonlineSource,
-          //SSSScanlator (PT-BR)
-          sssscanlatorSource,
           //Tsundoku Traduções (PT-BR)
           tsundokutraducoesSource,
           //Manga-Moon (TH)
@@ -248,10 +200,6 @@ List<Source> _mangareaderSourcesList =
           gaiatoonSource,
           //MajorScans (TR)
           majorscansSource,
-          //Manga Efendisi (TR)
-          mangaefendisiSource,
-          //Manga Kings (TR)
-          mangakingsSource,
           //Merlin Shoujo (TR)
           merlinshoujoSource,
           //Nirvana Manga (TR)
@@ -264,8 +212,6 @@ List<Source> _mangareaderSourcesList =
           sereinscanSource,
           //Shijie Scans (TR)
           shijiescansSource,
-          //SummerToon (TR)
-          summertoonSource,
           //Zenith Scans (TR)
           zenithscansSource,
         ]

@@ -9,7 +9,7 @@ Source _mangadiyariSource = Source(
 
   typeSource: "madara",
   iconUrl:
-      "https://raw.githubusercontent.com/tu-annguyen/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/tr/mangadiyari/icon.png",
+      "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/src/tr/mangadiyari/icon.png",
   dateFormat: "MMM dd, yyyy",
   dateFormatLocale: "tr",
 );
