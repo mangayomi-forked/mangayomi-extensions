@@ -191,7 +191,9 @@ class MangaReader extends MProvider {
 
     manga.description =
         seriesDetails
-            .selectFirst(".desc, .entry-content[itemprop=description]")
+            .selectFirst(
+              ".desc, .entry-content[itemprop=description], .lm4-summary-full",
+            )
             ?.text;
     final status =
         seriesDetails
@@ -214,7 +216,7 @@ class MangaReader extends MProvider {
     manga.genre =
         seriesDetails
             .select(
-              "div.gnr a, .mgen a, .seriestugenre a, " +
+              "div.gnr a, .mgen a, .seriestugenre a, .lm4-chip, " +
                   "span:contains(genre) , span:contains(التصنيف)",
             )
             .map((e) => e.text)
@@ -226,14 +228,17 @@ class MangaReader extends MProvider {
     for (var element in elements) {
       final urlElements = element.selectFirst("a");
       final name =
-          element.selectFirst(".lch a, .chapternum")?.text ?? urlElements.text;
+          element
+              .selectFirst(".lch a, .chapternum, .lm4-chapter-subtitle")
+              ?.text ??
+          urlElements.text;
       var chapter = MChapter();
       chapter.name = name;
       chapter.url = urlElements.attr("href");
       chapter.dateUpload =
           parseDates(
             [
-              element.selectFirst(".chapterdate")?.text ??
+              element.selectFirst(".chapterdate, .lm4-chapter-date")?.text ??
                   DateTime.now().millisecondsSinceEpoch.toString(),
             ],
             source.dateFormat,

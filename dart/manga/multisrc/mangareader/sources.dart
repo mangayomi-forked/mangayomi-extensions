@@ -69,7 +69,7 @@ import 'src/tr/sereinscan/sereinscan.dart';
 import 'src/tr/shijiescans/shijiescans.dart';
 import 'src/tr/zenithscans/zenithscans.dart';
 
-const mangareaderVersion = "0.1.67";
+const mangareaderVersion = "0.1.68";
 const mangareaderSourceCodeUrl =
     "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/$branchName/dart/manga/multisrc/mangareader/mangareader.dart";
 
