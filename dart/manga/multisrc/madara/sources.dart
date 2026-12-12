@@ -359,8 +359,6 @@ List<Source> _madaraSourcesList =
           atikrostSource,
           //DiamondFansub (TR)
           diamondfansubSource,
-          //ManWe (TR)
-          evascansSource,
           //Garcia Manga (TR)
           garciamangaSource,
           //GuncelManga (TR)
