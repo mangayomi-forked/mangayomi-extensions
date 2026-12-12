@@ -6,13 +6,13 @@ This repository contains the extension catalogues for the Mangayomi fork.
 
 Click on one of the buttons below to add the corresponding repository/repositories:
 
-<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26manga_url=https://mangayomi-forked.github.io/mangayomi-extensions/index.json%26anime_url=https://mangayomi-forked.github.io/mangayomi-extensions/anime_index.json%26novel_url=https://mangayomi-forked.github.io/mangayomi-extensions/novel_index.json"><img alt="Add all repositories" src="images/add-all-repositories.png" height="35"></a>
+<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26manga_url=https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/index.json%26anime_url=https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/anime_index.json%26novel_url=https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/novel_index.json"><img alt="Add all repositories" src="images/add-all-repositories.png" height="35"></a>
 
-<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26manga_url=https://mangayomi-forked.github.io/mangayomi-extensions/index.json"><img alt="Add manga repository" src="images/add-manga-repository.png" height="35"></a>
+<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26manga_url=https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/index.json"><img alt="Add manga repository" src="images/add-manga-repository.png" height="35"></a>
 
-<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26anime_url=https://mangayomi-forked.github.io/mangayomi-extensions/anime_index.json"><img alt="Add anime repository" src="images/add-anime-repository.png" height="35"></a>
+<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26anime_url=https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/anime_index.json"><img alt="Add anime repository" src="images/add-anime-repository.png" height="35"></a>
 
-<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26novel_url=https://mangayomi-forked.github.io/mangayomi-extensions/novel_index.json"><img alt="Add novel repository" src="images/add-novel-repository.png" height="35"></a>
+<a href="https://intradeus.github.io/http-protocol-redirector?r=mangayomi://add-repo?repo_name=mangayomi-extensions%26repo_url=https://github.com/mangayomi-forked/mangayomi-extensions%26novel_url=https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/novel_index.json"><img alt="Add novel repository" src="images/add-novel-repository.png" height="35"></a>
 
 If you installed the app via Live Container, then use the following buttons instead:
 
@@ -28,17 +28,17 @@ Or add them manually in the app (More -> Settings -> Browse):
 
 manga repo
 ```
-https://mangayomi-forked.github.io/mangayomi-extensions/index.json
+https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/index.json
 ```
 
 anime repo
 ```
-https://mangayomi-forked.github.io/mangayomi-extensions/anime_index.json
+https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/anime_index.json
 ```
 
 novel repo
 ```
-https://mangayomi-forked.github.io/mangayomi-extensions/novel_index.json
+https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/main/novel_index.json
 ```
 
 ## License
