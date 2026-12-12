@@ -122,7 +122,7 @@ import 'src/tr/mangawow/mangawow.dart';
 import 'src/tr/merlinscans/merlinscans.dart';
 import 'src/tr/ruyamanga/ruyamanga.dart';
 
-const madaraVersion = "0.1.3";
+const madaraVersion = "0.1.4";
 const madaraSourceCodeUrl =
     "https://raw.githubusercontent.com/mangayomi-forked/mangayomi-extensions/$branchName/dart/manga/multisrc/madara/madara.dart";
 

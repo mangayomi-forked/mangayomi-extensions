@@ -513,6 +513,8 @@ class Madara extends MProvider {
       "Manga Crab": "series",
       "KlikManga": "series",
       "Hwago": "komik",
+      "Grabber Zone": "comics",
+      "DiamondFansub": "seriler",
     };
 
     return sourceTypeMap[source.name] ?? "manga";
